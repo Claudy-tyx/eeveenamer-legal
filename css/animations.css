@@ -1,0 +1,57 @@
+@keyframes eeveeFloat {
+  0%, 100% { transform: translateY(0) rotate(-.4deg); }
+  50% { transform: translateY(-9px) rotate(.5deg); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: .35; transform: scale(.8) rotate(0); }
+  50% { opacity: 1; transform: scale(1.16) rotate(12deg); }
+}
+
+@keyframes orbitBreath {
+  0%, 100% { transform: rotate(-16deg) scale(1); opacity: .7; }
+  50% { transform: rotate(-12deg) scale(1.025); opacity: 1; }
+}
+
+@keyframes statusPulse {
+  0% { box-shadow: 0 0 0 0 rgba(131,169,107,.30); }
+  70% { box-shadow: 0 0 0 8px rgba(131,169,107,0); }
+  100% { box-shadow: 0 0 0 0 rgba(131,169,107,0); }
+}
+
+@keyframes petalFall {
+  0% { transform: translate3d(0,-30px,0) rotate(0deg); opacity: 0; }
+  8% { opacity: .8; }
+  75% { opacity: .65; }
+  100% { transform: translate3d(var(--drift),110vh,0) rotate(var(--spin)); opacity: 0; }
+}
+
+.hero-eevee { animation: eeveeFloat 4.6s ease-in-out infinite; }
+.hero-orbit { animation: orbitBreath 6s ease-in-out infinite; }
+.sparkle-a { animation: twinkle 2.8s ease-in-out infinite; }
+.sparkle-b { animation: twinkle 3.7s ease-in-out infinite .8s; }
+.sparkle-c { animation: twinkle 3.1s ease-in-out infinite 1.4s; }
+.status-dot { animation: statusPulse 2.8s ease-out infinite; }
+.cta-sparkle { animation: twinkle 3.5s ease-in-out infinite; }
+.petal { animation: petalFall var(--duration) linear var(--delay) infinite; }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .7s cubic-bezier(.2,.65,.3,1), transform .7s cubic-bezier(.2,.65,.3,1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: .09s; }
+.reveal-delay-2 { transition-delay: .18s; }
+.reveal-delay-3 { transition-delay: .27s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .petal-layer { display: none; }
+}

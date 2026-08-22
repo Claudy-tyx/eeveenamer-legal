@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fffaf2" />
+  <meta name="description" content="Compare EeveeNamer Basic, Premium and Premium 2 server tiers." />
+  <title>Tiers — EeveeNamer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="ambient ambient-three" aria-hidden="true"></div>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="EeveeNamer home">
+        <span class="brand-mark">✦</span>
+        <span>EeveeNamer</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="commands.html">Commands</a>
+        <a class="active" href="tiers.html">Tiers</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shell tier-hero section-pad">
+      <div class="tier-hero-copy reveal">
+        <span class="eyebrow">Server tiers</span>
+        <h1>Start simple.<br><span>Grow when you need to.</span></h1>
+        <p>
+          Every server begins on <strong>Basic</strong> automatically. Premium tiers unlock higher limits and extra ping tools for larger or more active communities.
+        </p>
+        <div class="tier-hero-note">
+          <span class="tier-note-icon">✦</span>
+          <span>No purchase flow is available yet. Premium access is currently assigned separately.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell tiers-grid-section">
+      <div class="tiers-grid">
+        <article class="tier-card tier-basic reveal">
+          <div class="tier-card-top">
+            <span class="tier-icon">♡</span>
+            <span class="tier-badge">Default tier</span>
+          </div>
+          <h2>Basic</h2>
+          <p class="tier-summary">A lightweight starting tier for every server that invites EeveeNamer.</p>
+          <div class="tier-stats">
+            <div><strong>5</strong><span>Incense slots</span></div>
+            <div><strong>50%</strong><span>Max coverage</span></div>
+          </div>
+          <div class="tier-divider"></div>
+          <ul class="tier-feature-list">
+            <li class="included"><span>✓</span> Collection pings</li>
+            <li class="included"><span>✓</span> Shiny hunt pings</li>
+            <li class="included"><span>✓</span> Starboard</li>
+            <li class="not-included"><span>—</span> Type pings</li>
+            <li class="not-included"><span>—</span> Region pings</li>
+            <li class="not-included"><span>—</span> Reserve system</li>
+          </ul>
+          <div class="tier-card-footer">New servers automatically receive Basic.</div>
+        </article>
+
+        <article class="tier-card tier-premium featured reveal reveal-delay-1">
+          <div class="tier-card-top">
+            <span class="tier-icon">✦</span>
+            <span class="tier-badge">More access</span>
+          </div>
+          <h2>Premium</h2>
+          <p class="tier-summary">Full EeveeNamer functionality with expanded monitoring and ping features.</p>
+          <div class="tier-stats">
+            <div><strong>200</strong><span>Incense slots</span></div>
+            <div><strong>100%</strong><span>Max coverage</span></div>
+          </div>
+          <div class="tier-divider"></div>
+          <ul class="tier-feature-list">
+            <li class="included"><span>✓</span> Collection pings</li>
+            <li class="included"><span>✓</span> Shiny hunt pings</li>
+            <li class="included"><span>✓</span> Type pings</li>
+            <li class="included"><span>✓</span> Region pings</li>
+            <li class="included"><span>✓</span> Starboard</li>
+            <li class="included"><span>✓</span> Reserve system</li>
+          </ul>
+          <div class="tier-card-footer">Premium access is assigned separately for now.</div>
+        </article>
+
+        <article class="tier-card tier-premium2 reveal reveal-delay-2">
+          <div class="tier-card-top">
+            <span class="tier-icon">✧</span>
+            <span class="tier-badge">High capacity</span>
+          </div>
+          <h2>Premium 2</h2>
+          <p class="tier-summary">Everything in Premium, with additional incense capacity for very active servers.</p>
+          <div class="tier-stats">
+            <div><strong>300</strong><span>Incense slots</span></div>
+            <div><strong>100%</strong><span>Max coverage</span></div>
+          </div>
+          <div class="tier-divider"></div>
+          <div class="everything-premium">
+            <span class="everything-icon">✦</span>
+            <div><strong>Everything in Premium</strong><span>Plus 100 extra incense slots.</span></div>
+          </div>
+          <ul class="tier-feature-list compact">
+            <li class="included"><span>✓</span> Collection + shiny hunt pings</li>
+            <li class="included"><span>✓</span> Type + region pings</li>
+            <li class="included"><span>✓</span> Starboard + reserve system</li>
+          </ul>
+          <div class="tier-card-footer">Built for larger or higher-volume communities.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell section-pad comparison-section">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Compare</span>
+        <h2>See every perk at a glance.</h2>
+        <p>Basic covers the essentials. Premium unlocks all current features, while Premium 2 increases capacity further.</p>
+      </div>
+
+      <div class="comparison-card reveal">
+        <div class="comparison-scroll" role="region" aria-label="Tier feature comparison" tabindex="0">
+          <table class="tier-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th><span class="table-tier-dot basic-dot"></span>Basic</th>
+                <th><span class="table-tier-dot premium-dot"></span>Premium</th>
+                <th><span class="table-tier-dot premium2-dot"></span>Premium 2</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Incense slots</td><td><strong>5</strong></td><td><strong>200</strong></td><td><strong>300</strong></td></tr>
+              <tr><td>Maximum coverage</td><td><strong>50%</strong></td><td><strong>100%</strong></td><td><strong>100%</strong></td></tr>
+              <tr><td>Collection pings</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Shiny hunt pings</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Type pings</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Region pings</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Starboard</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Reserve system</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell tier-explainer-section">
+      <div class="tier-explainer reveal">
+        <div>
+          <span class="section-kicker">Good to know</span>
+          <h2>Basic is automatic.</h2>
+          <p>
+            Inviting EeveeNamer never places your server into a paid or Premium tier. New servers begin on Basic, and Premium access only changes when it is assigned separately.
+          </p>
+        </div>
+        <a class="button button-secondary" href="https://discord.com/oauth2/authorize?client_id=1507335922251993098&permissions=117760&integration_type=0&scope=bot+applications.commands">Invite EeveeNamer <span class="button-arrow">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark">✦</span><span>EeveeNamer</span></a>
+        <p>Made with ♡ by Claudy.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="commands.html">Commands</a>
+        <a href="tiers.html">Tiers</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

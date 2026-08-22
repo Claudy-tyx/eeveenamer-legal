@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Search and browse EeveeNamer Discord bot commands." />
+  <title>Commands — EeveeNamer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <script defer src="js/main.js"></script>
+  <script defer src="js/commands.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="ambient ambient-three"></div>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav shell">
+      <a class="brand" href="index.html"><span class="brand-mark">✦</span><span>EeveeNamer</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a class="active" href="commands.html">Commands</a><a href="tiers.html">Tiers</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shell page-hero reveal visible">
+      <span class="section-kicker">Command guide</span>
+      <h1>Useful tools, <span>easy to find.</span></h1>
+      <p>Search EeveeNamer’s current prefix commands, filter by feature, and click Copy when you find what you need.</p>
+      <div class="info-pill">✦ Default prefix: <code>c!</code></div>
+    </section>
+
+    <section class="shell command-browser reveal visible">
+      <div class="command-toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="commandSearch" type="search" placeholder="Search commands, features, or tiers…" autocomplete="off" />
+        </label>
+        <span class="result-count" id="commandCount"></span>
+      </div>
+      <div class="filter-row" aria-label="Command categories">
+        <button class="filter-pill active" data-command-filter="all" type="button">All</button>
+        <button class="filter-pill" data-command-filter="general" type="button">General</button>
+        <button class="filter-pill" data-command-filter="shiny" type="button">Shiny Hunt</button>
+        <button class="filter-pill" data-command-filter="collection" type="button">Collection</button>
+        <button class="filter-pill" data-command-filter="premium" type="button">Type & Region</button>
+        <button class="filter-pill" data-command-filter="reserve" type="button">Reserve</button>
+        <button class="filter-pill" data-command-filter="staff" type="button">Staff</button>
+      </div>
+      <div class="command-grid" id="commandGrid"></div>
+      <div class="command-empty" id="commandEmpty" hidden>
+        <span>✦</span><h2>No commands found.</h2><p>Try a different keyword or category.</p>
+      </div>
+    </section>
+
+    <section class="shell commands-note reveal">
+      <div>
+        <span class="section-kicker">Tier note</span>
+        <h2>Some tools unlock with Premium.</h2>
+        <p>Type pings, region pings, and the reserve system require a Premium tier. Every newly added server starts on Basic.</p>
+      </div>
+      <a class="button button-secondary" href="tiers.html">Compare tiers <span class="button-arrow">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✦</span><span>EeveeNamer</span></a><p>Made with ♡ by Claudy.</p></div>
+      <div class="footer-links"><a href="index.html">Home</a><a href="commands.html">Commands</a><a href="tiers.html">Tiers</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </div>
+  </footer>
+</body>
+</html>
