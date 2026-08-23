@@ -12,6 +12,10 @@ const COMMANDS = [
 
   { command: 'c!sh <pokemon>', category: 'shiny', tier: 'Basic', description: 'Set your shiny hunt target.' },
   { command: 'c!sh clear', category: 'shiny', tier: 'Basic', description: 'Clear your current shiny hunt.' },
+  { command: 'c!lock', category: 'shiny', tier: 'Basic', description: 'Locks a channel from PokeTwo.' },
+  { command: 'c!unlock', category: 'shiny', tier: 'Basic', description: 'Unlocks a locked channel.' },
+  { command: 'c!setlocktimer', category: 'shiny', tier: 'Basic', description: 'Sets sh lock timer duration.' },
+  { command: 'c!shtimer', category: 'shiny', tier: 'Basic', description: 'Sets shiny catch timer.' },
 
   { command: 'c!cl add <pokemon/category>', category: 'collection', tier: 'Basic', description: 'Add one or more Pokémon or supported categories to your collection targets.' },
   { command: 'c!cl remove <pokemon/category>', category: 'collection', tier: 'Basic', description: 'Remove Pokémon or categories from your collection targets.' },
