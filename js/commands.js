@@ -6,6 +6,9 @@ const COMMANDS = [
   { command: 'c!afk', category: 'shiny', tier: 'Basic', description: 'Toggle your shiny-hunt and collection AFK status.' },
   { command: 'c!tags <pokemon>', category: 'shiny', tier: 'Basic', description: 'See current servers collection list for that specific Pokémon.' },
   { command: 'c!sr <pokemon>', category: 'shiny', tier: 'Basic', description: 'Check specific Pokémon\'s spawnrate.' },
+  { command: 'c!dex', category: 'collection', tier: 'Basic', description: 'Extract from Pokedex embed the list of pokemon u need next spawn.' },
+  { command: 'c!feedback', category: 'general', tier: 'Basic', description: 'Send a feedback to owner.' },
+  { command: 'c!report', category: 'general', tier: 'Basic', description: 'Report a bug.' },
 
   { command: 'c!sh <pokemon>', category: 'shiny', tier: 'Basic', description: 'Set your shiny hunt target.' },
   { command: 'c!sh clear', category: 'shiny', tier: 'Basic', description: 'Clear your current shiny hunt.' },
