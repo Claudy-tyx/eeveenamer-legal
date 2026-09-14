@@ -9,6 +9,8 @@ const COMMANDS = [
   { command: 'c!dex', category: 'collection', tier: 'Basic', description: 'Extract from Pokedex embed the list of pokemon u need next spawn.' },
   { command: 'c!feedback', category: 'general', tier: 'Basic', description: 'Send a feedback to owner.' },
   { command: 'c!report', category: 'general', tier: 'Basic', description: 'Report a bug.' },
+  { command: 'c!extract', category: 'general', tier: 'Basic', description: 'Extract pokemon ids from embed.' },
+  { command: 'c!dchelp', category: 'general', tier: 'Basic', description: 'Steps to use daycare features.' },
 
   { command: 'c!sh <pokemon>', category: 'shiny', tier: 'Basic', description: 'Set your shiny hunt target.' },
   { command: 'c!sh clear', category: 'shiny', tier: 'Basic', description: 'Clear your current shiny hunt.' },
